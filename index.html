@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Safa Cleaning — Professional Cleaning Services Dubai | خدمات التنظيف دبي</title>
+<meta name="description" content="Dubai's premium cleaning service. House, commercial & furniture cleaning. Book via WhatsApp."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+      <div class="nav-logo-text">Safa Cleaning<small>DUBAI</small></div>
+    </a>
+    <div class="nav-links">
+      <a href="services.html" data-en="Services" data-ar="الخدمات">Services</a>
+      <a href="pricing.html" data-en="Pricing" data-ar="الأسعار">Pricing</a>
+      <a href="contact.html" data-en="Contact" data-ar="اتصل بنا">Contact</a>
+    </div>
+    <div class="nav-right">
+      <div class="lang-toggle">
+        <button class="lang-btn active" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" onclick="setLang('ar')">AR</button>
+      </div>
+      <a href="https://wa.me/971545874342?text=Hello%2C%20I'd%20like%20to%20book%20a%20cleaning%20service." target="_blank" rel="noopener" class="nav-cta">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.528 5.85L.072 23.927a.5.5 0 00.602.6l6.064-1.449A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+        <span data-en="Book Now" data-ar="احجز الآن">Book Now</span>
+      </a>
+      <button class="ham" onclick="toggleMob()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mob-menu" id="mobMenu">
+  <a href="services.html" onclick="closeMob()" data-en="Services" data-ar="الخدمات">Services</a>
+  <a href="pricing.html" onclick="closeMob()" data-en="Pricing" data-ar="الأسعار">Pricing</a>
+  <a href="contact.html" onclick="closeMob()" data-en="Contact" data-ar="اتصل بنا">Contact</a>
+  <div class="mob-div"></div>
+  <a href="tel:+971545874342">📞 +971 54 587 4342</a>
+  <a href="mailto:Safacleaning@gmail.com">✉️ Safacleaning@gmail.com</a>
+  <a href="https://wa.me/971545874342" target="_blank" class="btn btn-wa" style="margin-top:8px;width:100%;justify-content:center">Book via WhatsApp</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"><img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=1600&q=90&fit=crop&crop=center" alt="Professional cleaning Dubai"/></div>
+  <div class="container hero-content">
+    <div class="hero-eyebrow"><span class="dot"></span><span data-en="Dubai's Premium Cleaning Service" data-ar="خدمة التنظيف المتميزة في دبي">Dubai's Premium Cleaning Service</span></div>
+    <h1 class="hero-h1" data-en="A Cleaner Home.<br/><span class='grad-text'>A Better Life.</span>" data-ar="منزل أنظف.<br/><span class='grad-text'>حياة أفضل.</span>">A Cleaner Home.<br/><span class="grad-text">A Better Life.</span></h1>
+    <p class="hero-sub" data-en="Professional cleaning for Dubai homes, offices and furniture. Vetted staff, eco-friendly products, and a 100% satisfaction guarantee — every time." data-ar="تنظيف احترافي للمنازل والمكاتب والأثاث في دبي. موظفون موثوقون، منتجات صديقة للبيئة، وضمان الرضا 100%.">Professional cleaning for Dubai homes, offices and furniture. Vetted staff, eco-friendly products, and a 100% satisfaction guarantee — every time.</p>
+    <div class="hero-btns">
+      <a href="https://wa.me/971545874342?text=Hello%2C%20I'd%20like%20to%20book%20a%20cleaning%20service." target="_blank" rel="noopener" class="btn btn-wa">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.528 5.85L.072 23.927a.5.5 0 00.602.6l6.064-1.449A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+        <span data-en="Book via WhatsApp" data-ar="احجز عبر واتساب">Book via WhatsApp</span>
+      </a>
+      <a href="pricing.html" class="btn btn-ghost" data-en="View Pricing" data-ar="عرض الأسعار">View Pricing</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><strong>500+</strong><span data-en="Happy Clients" data-ar="عميل سعيد">Happy Clients</span></div>
+      <div class="hero-stat-sep"></div>
+      <div class="hero-stat"><strong>4.9★</strong><span data-en="Average Rating" data-ar="متوسط التقييم">Average Rating</span></div>
+      <div class="hero-stat-sep"></div>
+      <div class="hero-stat"><strong>100%</strong><span data-en="Satisfaction Guarantee" data-ar="ضمان الرضا">Satisfaction Guarantee</span></div>
+    </div>
+    <div class="hero-badges">
+      <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="13" height="13"><polyline points="20 6 9 17 4 12"/></svg><span data-en="From AED 35/hr" data-ar="من 35 درهم / ساعة">From AED 35/hr</span></div>
+      <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="13" height="13"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span data-en="Vetted & Insured" data-ar="موثوق ومؤمن">Vetted & Insured</span></div>
+      <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="13" height="13"><path d="M12 22V8"/><path d="M5 12H2a10 10 0 0020 0h-3"/></svg><span data-en="Eco Products" data-ar="منتجات بيئية">Eco Products</span></div>
+      <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="13" height="13"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><span data-en="Same-day Available" data-ar="متاح في نفس اليوم">Same-day Available</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- AREAS STRIP -->
+<div class="strip">
+  <div class="strip-inner">
+    <span class="strip-label" data-en="Serving across Dubai" data-ar="نخدم في جميع أنحاء دبي">Serving across Dubai</span>
+    <div class="strip-chip">Downtown Dubai</div>
+    <div class="strip-chip">JLT & Marina</div>
+    <div class="strip-chip">Palm Jumeirah</div>
+    <div class="strip-chip">Al Barsha</div>
+    <div class="strip-chip">DIFC & Business Bay</div>
+    <div class="strip-chip">Jumeirah</div>
+    <div class="strip-chip">Deira & Bur Dubai</div>
+  </div>
+</div>
+
+<!-- PROCESS -->
+<section class="section bg2" id="process">
+  <div class="container">
+    <div class="sec-head">
+      <div class="tag reveal"><span class="dot"></span><span data-en="How It Works" data-ar="كيف يعمل">How It Works</span></div>
+      <h2 class="reveal" data-en="Book in Under 2 Minutes" data-ar="احجز في أقل من دقيقتين">Book in Under 2 Minutes</h2>
+      <p class="sub reveal d2" style="max-width:520px;margin:0 auto" data-en="No apps, no forms, no hassle. Just WhatsApp us and we handle everything." data-ar="لا تطبيقات، لا نماذج، لا متاعب. فقط راسلنا على واتساب وسنتولى كل شيء.">No apps, no forms, no hassle. Just WhatsApp us and we handle everything.</p>
+    </div>
+    <div class="process-grid">
+      <div class="proc-step reveal d1">
+        <div class="proc-num">01</div>
+        <div class="proc-icon"><svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.528 5.85L.072 23.927a.5.5 0 00.602.6l6.064-1.449A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg></div>
+        <div class="proc-title" data-en="WhatsApp Us" data-ar="راسلنا على واتساب">WhatsApp Us</div>
+        <div class="proc-text" data-en="Send your location, property type and preferred date. We reply within minutes." data-ar="أرسل موقعك ونوع العقار والتاريخ المفضل. نرد في غضون دقائق.">Send your location, property type and preferred date. We reply within minutes.</div>
+      </div>
+      <div class="proc-step reveal d2">
+        <div class="proc-num">02</div>
+        <div class="proc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <div class="proc-title" data-en="We Confirm & Prepare" data-ar="نؤكد ونستعد">We Confirm & Prepare</div>
+        <div class="proc-text" data-en="We match you with a vetted cleaner, confirm timing and prepare all supplies." data-ar="نوفر لك موظف تنظيف موثوق، نؤكد الوقت، ونجهز جميع المستلزمات.">We match you with a vetted cleaner, confirm timing and prepare all supplies.</div>
+      </div>
+      <div class="proc-step reveal d3">
+        <div class="proc-num">03</div>
+        <div class="proc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg></div>
+        <div class="proc-title" data-en="We Clean Your Space" data-ar="ننظف مساحتك">We Clean Your Space</div>
+        <div class="proc-text" data-en="Your professional arrives on time and delivers a thorough, meticulous clean." data-ar="يصل المحترف في الوقت المحدد ويقدم تنظيفاً شاملاً ودقيقاً.">Your professional arrives on time and delivers a thorough, meticulous clean.</div>
+      </div>
+      <div class="proc-step reveal d4">
+        <div class="proc-num">04</div>
+        <div class="proc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <div class="proc-title" data-en="Relax & Enjoy" data-ar="استرخ واستمتع">Relax & Enjoy</div>
+        <div class="proc-text" data-en="Come home to a spotless space. Not happy? We return and fix it free of charge." data-ar="عد إلى منزل نظيف. غير راضٍ؟ نعود ونصلح ذلك مجاناً.">Come home to a spotless space. Not happy? We return and fix it free of charge.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="sec-head">
+      <div class="tag reveal"><span class="dot"></span><span data-en="Our Services" data-ar="خدماتنا">Our Services</span></div>
+      <h2 class="reveal" data-en="Everything Your Space Needs" data-ar="كل ما تحتاجه مساحتك">Everything Your Space Needs</h2>
+      <p class="sub reveal d2" style="max-width:520px;margin:0 auto" data-en="From daily home maintenance to deep office sanitisation — we've got you covered." data-ar="من صيانة المنزل اليومية إلى التعقيم العميق — نحن نغطيك في كل مكان.">From daily home maintenance to deep office sanitisation — we've got you covered.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-card reveal d1">
+        <div class="svc-img"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=700&q=80&fit=crop" alt="Residential cleaning Dubai"/><div class="svc-img-tag" data-en="Most Popular" data-ar="الأكثر شيوعاً">Most Popular</div></div>
+        <div class="svc-body">
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+          <h3 data-en="Residential Cleaning" data-ar="تنظيف المنازل">Residential Cleaning</h3>
+          <p data-en="Regular and deep cleaning for apartments, villas and townhouses. From studios to 4BR villas." data-ar="تنظيف منتظم وعميق للشقق والفلل في دبي. من الاستوديو إلى الفلل الكبيرة.">Regular and deep cleaning for apartments, villas and townhouses. From studios to 4BR villas.</p>
+          <div class="svc-features">
+            <div class="svc-feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="13" height="13"><polyline points="20 6 9 17 4 12"/></svg><span data-en="Regular & deep cleaning" data-ar="تنظيف منتظم وعميق">Regular & deep cleaning</span></div>
+            <div class="svc-feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="13" height="13"><polyline points="20 6 9 17 4 12"/></svg><span data-en="Move-in / Move-out" data-ar="التنظيف عند الانتقال">Move-in / Move-out</span></div>
+            <div class="svc-feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="13" height="13"><polyline points="20 6 9 17 4 12"/></svg><span data-en="Weekly & monthly plans" data-ar="خطط أسبوعية وشهرية">Weekly & monthly plans</span></div>
+          </div>
+          <a href="services.html#residential" class="svc-link"><span data-en="View Service" data-ar="عرض الخدمة">View Service</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+      <div class="svc-card reveal d2">
+        <div class="svc-img"><img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=700&q=80&fit=crop" alt="Commercial office cleaning Dubai"/><div class="svc-img-tag" data-en="Corporate" data-ar="تجاري">Corporate</div></div>
+        <div class="svc-body">
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg></div>
+          <h3 data-en="Commercial Cleaning" data-ar="التنظيف التجاري">Commercial Cleaning</h3>
+          <p data-en="Offices, retail, showrooms, gyms and post-event cleaning. Trusted by businesses across Dubai." data-ar="المكاتب، محلات التجزئة، صالات العرض، الصالات الرياضية والتنظيف بعد الفعاليات.">Offices, retail, showrooms, gyms and post-event cleaning. Trusted by businesses across Dubai.</p>
+          <div class="svc-features">
+            <div class="svc-feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="13" height="13"><polyline points="20 6 9 17 4 12"/></svg><span data-en="Offices & co-working spaces" data-ar="المكاتب ومساحات العمل المشترك">Offices & co-working spaces</span></div>
+            <div class="svc-feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="13" height="13"><polyline points="20 6 9 17 4 12"/></svg><span data-en="Retail & showrooms" data-ar="محلات التجزئة وصالات العرض">Retail & showrooms</span></div>
+            <div class="svc-feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="13" height="13"><polyline points="20 6 9 17 4 12"/></svg><span data-en="Post-event & post-construction" data-ar="ما بعد الفعاليات والبناء">Post-event & post-construction</span></div>
+          </div>
+          <a href="services.html#commercial" class="svc-link"><span data-en="View Service" data-ar="عرض الخدمة">View Service</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+      <div class="svc-card reveal d3">
+        <div class="svc-img"><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=700&q=80&fit=crop" alt="Sofa furniture cleaning Dubai"/><div class="svc-img-tag" data-en="Specialist" data-ar="متخصص">Specialist</div></div>
+        <div class="svc-body">
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><path d="M3 9h18v8a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><path d="M3 9V7a2 2 0 012-2h14a2 2 0 012 2v2"/></svg></div>
+          <h3 data-en="Furniture Cleaning" data-ar="تنظيف الأثاث">Furniture Cleaning</h3>
+          <p data-en="Sofa, rug, mattress and appliance cleaning. Remove stains, allergens and odours and restore your furniture." data-ar="تنظيف الكنب والسجاد والمراتب والأجهزة. إزالة البقع ومسببات الحساسية والروائح.">Sofa, rug, mattress and appliance cleaning. Remove stains, allergens and odours and restore your furniture.</p>
+          <div class="svc-features">
+            <div class="svc-feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="13" height="13"><polyline points="20 6 9 17 4 12"/></svg><span data-en="Sofa & upholstery deep clean" data-ar="تنظيف عميق للأرائك والمقاعد">Sofa & upholstery deep clean</span></div>
+            <div class="svc-feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="13" height="13"><polyline points="20 6 9 17 4 12"/></svg><span data-en="Carpet & rug extraction" data-ar="تنظيف السجاد بالاستخراج">Carpet & rug extraction</span></div>
+            <div class="svc-feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="13" height="13"><polyline points="20 6 9 17 4 12"/></svg><span data-en="Mattress & appliance cleaning" data-ar="تنظيف المراتب والأجهزة">Mattress & appliance cleaning</span></div>
+          </div>
+          <a href="services.html#furniture" class="svc-link"><span data-en="View Service" data-ar="عرض الخدمة">View Service</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section bg2" id="testimonials">
+  <div class="container">
+    <div class="sec-head">
+      <div class="tag reveal"><span class="dot"></span><span data-en="Client Reviews" data-ar="تقييمات العملاء">Client Reviews</span></div>
+      <h2 class="reveal" data-en="What Our Clients Say" data-ar="ماذا يقول عملاؤنا">What Our Clients Say</h2>
+      <p class="sub reveal d2" style="max-width:480px;margin:0 auto" data-en="Real reviews from real Dubai families and businesses." data-ar="تقييمات حقيقية من عائلات وشركات دبي.">Real reviews from real Dubai families and businesses.</p>
+    </div>
+  </div>
+  <div class="testi-wrap">
+    <div class="testi-track">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">"As a mother of three, keeping our villa clean was exhausting. Safa's team comes every week and I finally have time for my children. The cleaners are professional, kind, and treat our home with such care."</p>
+        <div class="testi-author"><div class="testi-av"><img src="https://images.unsplash.com/photo-1587392679-c492dff6c2b2?w=100&q=80&fit=crop&crop=face" alt="Fatima"/></div><div><div class="testi-name">Fatima Al Hashemi</div><div class="testi-loc">Jumeirah, Dubai — Mother of 3</div></div></div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">"I travel for work constantly and needed a reliable team for monthly deep cleans. Safa never misses a beat — the apartment is always perfect when I return. Absolutely worth every dirham."</p>
+        <div class="testi-author"><div class="testi-av"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80&fit=crop&crop=face" alt="Ahmed"/></div><div><div class="testi-name">Ahmed Khalil</div><div class="testi-loc">Downtown Dubai — Business Professional</div></div></div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">"We had our large family sofa cleaned — years of stains from the children and we thought it was ruined. The Safa team came in and it looks completely brand new. Our whole family was amazed!"</p>
+        <div class="testi-author"><div class="testi-av"><img src="https://images.unsplash.com/photo-1564564321837-a57b7070ac4f?w=100&q=80&fit=crop&crop=face" alt="Rania"/></div><div><div class="testi-name">Rania Mansour</div><div class="testi-loc">Al Barsha, Dubai — Sofa Cleaning</div></div></div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">"Booked a move-out clean via WhatsApp in literally 2 minutes. They came the next morning, did an incredible job, and I got my full deposit back. Can't ask for more!"</p>
+        <div class="testi-author"><div class="testi-av"><img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80&fit=crop&crop=face" alt="James"/></div><div><div class="testi-name">James Walker</div><div class="testi-loc">Marina, Dubai — Move-out Clean</div></div></div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">"أنا أم لطفلين صغيرين وفيلتنا كانت تحتاج تنظيفاً عميقاً كل أسبوع. فريق صفا محترف جداً، ومنتجاتهم آمنة للأطفال. أنصح كل عائلة في دبي بهم بشدة."</p>
+        <div class="testi-author"><div class="testi-av"><img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=100&q=80&fit=crop&crop=face" alt="Noura"/></div><div><div class="testi-name">نورا العبدالله</div><div class="testi-loc">جميرا، دبي</div></div></div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">"Our office in Business Bay needed a professional weekly team. Safa provides consistent quality, always works around our schedule, and the staff are courteous and thorough every single time."</p>
+        <div class="testi-author"><div class="testi-av"><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=100&q=80&fit=crop&crop=face" alt="Sarah"/></div><div><div class="testi-name">Sarah Al Zaabi</div><div class="testi-loc">Business Bay, Dubai — Commercial</div></div></div>
+      </div>
+      <!-- Duplicate for seamless loop -->
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">"As a mother of three, keeping our villa clean was exhausting. Safa's team comes every week and I finally have time for my children. The cleaners are professional, kind, and treat our home with such care."</p>
+        <div class="testi-author"><div class="testi-av"><img src="https://images.unsplash.com/photo-1587392679-c492dff6c2b2?w=100&q=80&fit=crop&crop=face" alt="Fatima"/></div><div><div class="testi-name">Fatima Al Hashemi</div><div class="testi-loc">Jumeirah, Dubai — Mother of 3</div></div></div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">"I travel for work constantly and needed a reliable team for monthly deep cleans. Safa never misses a beat — the apartment is always perfect when I return. Absolutely worth every dirham."</p>
+        <div class="testi-author"><div class="testi-av"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80&fit=crop&crop=face" alt="Ahmed"/></div><div><div class="testi-name">Ahmed Khalil</div><div class="testi-loc">Downtown Dubai — Business Professional</div></div></div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">"We had our large family sofa cleaned — years of stains from the children and we thought it was ruined. The Safa team came in and it looks completely brand new. Our whole family was amazed!"</p>
+        <div class="testi-author"><div class="testi-av"><img src="https://images.unsplash.com/photo-1564564321837-a57b7070ac4f?w=100&q=80&fit=crop&crop=face" alt="Rania"/></div><div><div class="testi-name">Rania Mansour</div><div class="testi-loc">Al Barsha, Dubai — Sofa Cleaning</div></div></div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">"أنا أم لطفلين صغيرين وفيلتنا كانت تحتاج تنظيفاً عميقاً كل أسبوع. فريق صفا محترف جداً، ومنتجاتهم آمنة للأطفال. أنصح كل عائلة في دبي بهم بشدة."</p>
+        <div class="testi-author"><div class="testi-av"><img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=100&q=80&fit=crop&crop=face" alt="Noura"/></div><div><div class="testi-name">نورا العبدالله</div><div class="testi-loc">جميرا، دبي</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING PREVIEW -->
+<section class="section" id="pricing">
+  <div class="container">
+    <div class="sec-head">
+      <div class="tag reveal"><span class="dot"></span><span data-en="Pricing" data-ar="الأسعار">Pricing</span></div>
+      <h2 class="reveal" data-en="Simple, Transparent Pricing" data-ar="أسعار شفافة وبسيطة">Simple, Transparent Pricing</h2>
+      <p class="sub reveal d2" style="max-width:520px;margin:0 auto" data-en="No hidden fees. No contracts. Pay by the hour or choose a package." data-ar="لا رسوم خفية. لا عقود. ادفع بالساعة أو اختر باقة.">No hidden fees. No contracts. Pay by the hour or choose a package.</p>
+    </div>
+    <div class="pricing-tabs reveal">
+      <button class="ptab active" onclick="switchTab(this,'tab-res')">Residential / سكني</button>
+      <button class="ptab" onclick="switchTab(this,'tab-com')">Commercial / تجاري</button>
+      <button class="ptab" onclick="switchTab(this,'tab-fur')">Furniture / الأثاث</button>
+    </div>
+    <div id="tab-res" class="ptab-content active">
+      <div class="price-grid">
+        <div class="price-card reveal d1">
+          <div class="price-name" data-en="Per Hour" data-ar="بالساعة">Per Hour</div>
+          <div class="price-amount"><sup>AED </sup>35<span> /hr</span></div>
+          <p class="price-desc" data-en="Regular maintenance. Minimum 3 hours." data-ar="صيانة منتظمة. 3 ساعات كحد أدنى.">Regular maintenance. Minimum 3 hours.</p>
+          <div class="price-sep"></div>
+          <div class="price-feats">
+            <div class="pf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg>All supplies included</div>
+            <div class="pf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg>Vetted professionals</div>
+            <div class="pf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg>Flexible scheduling</div>
+          </div>
+          <a href="https://wa.me/971545874342?text=I'd like hourly residential cleaning please." target="_blank" class="btn btn-outline" style="width:100%;justify-content:center">Book Hourly</a>
+        </div>
+        <div class="price-card featured reveal d2">
+          <div class="feat-badge">Best Value</div>
+          <div class="price-name">Deep Clean — 1BR</div>
+          <div class="price-amount"><sup>AED </sup>249</div>
+          <p class="price-desc">Studio: AED 180 · 1BR: AED 249 · 2BR: AED 349</p>
+          <div class="price-sep"></div>
+          <div class="price-feats">
+            <div class="pf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg>All rooms top to bottom</div>
+            <div class="pf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg>Inside fridge & oven</div>
+            <div class="pf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg>Balcony & windows</div>
+            <div class="pf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg>Satisfaction guarantee</div>
+          </div>
+          <a href="https://wa.me/971545874342?text=I'd like a deep clean please." target="_blank" class="btn btn-primary" style="width:100%;justify-content:center">Book Deep Clean</a>
+        </div>
+        <div class="price-card reveal d3">
+          <div class="price-name">Monthly Plan</div>
+          <div class="price-amount"><sup>AED </sup>30<span> /hr</span></div>
+          <p class="price-desc">Commit monthly and save 14% vs standard rate.</p>
+          <div class="price-sep"></div>
+          <div class="price-feats">
+            <div class="pf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg>Save 14% on standard rate</div>
+            <div class="pf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg>Same cleaner every time</div>
+            <div class="pf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg>Priority scheduling</div>
+          </div>
+          <a href="https://wa.me/971545874342?text=I'd like the monthly cleaning plan please." target="_blank" class="btn btn-outline" style="width:100%;justify-content:center">Start Monthly Plan</a>
+        </div>
+      </div>
+    </div>
+    <div id="tab-com" class="ptab-content">
+      <div class="price-grid">
+        <div class="price-card reveal d1">
+          <div class="price-name">Office Cleaning</div>
+          <div class="price-amount"><sup>AED </sup>40<span>/hr</span></div>
+          <p class="price-desc">Regular office cleaning. Minimum 4 hours per visit.</p>
+          <div class="price-sep"></div>
+          <div class="price-feats">
+            <div class="pf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg>Desks, floors & bathrooms</div>
+            <div class="pf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg>Daily, weekly or monthly</div>
+            <div class="pf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg>Kitchen & pantry areas</div>
+          </div>
+          <a href="https://wa.me/971545874342?text=I'd like a commercial cleaning quote please." target="_blank" class="btn btn-outline" style="width:100%;justify-content:center">Get Quote</a>
+        </div>
+        <div class="price-card featured reveal d2">
+          <div class="feat-badge">Most Requested</div>
+          <div class="price-name">Small Office Package</div>
+          <div class="price-amount"><sup>AED </sup>299<span>/visit</span></div>
+          <p class="price-desc">Full clean for offices up to 100 sqm. All supplies included.</p>
+          <div class="price-sep"></div>
+          <div class="price-feats">
+            <div class="pf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg>Up to 100 sqm</div>
+            <div class="pf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg>Monthly contracts available</div>
+            <div class="pf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg>All supplies included</div>
+          </div>
+          <a href="https://wa.me/971545874342?text=I'd like the small office package please." target="_blank" class="btn btn-primary" style="width:100%;justify-content:center">Book Package</a>
+        </div>
+        <div class="price-card reveal d3">
+          <div class="price-name">Custom / Large Spaces</div>
+          <div class="price-amount" style="font-size:2.2rem">Custom</div>
+          <p class="price-desc">Post-event, large offices, retail, showrooms, gyms, post-construction.</p>
+          <div class="price-sep"></div>
+          <div class="price-feats">
+            <div class="pf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg>Post-construction cleaning</div>
+            <div class="pf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg>Post-event rapid turnaround</div>
+            <div class="pf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg>Tailored cleaning plan</div>
+          </div>
+          <a href="https://wa.me/971545874342?text=I need a custom commercial cleaning quote." target="_blank" class="btn btn-outline" style="width:100%;justify-content:center">Get Custom Quote</a>
+        </div>
+      </div>
+    </div>
+    <div id="tab-fur" class="ptab-content">
+      <div class="price-grid">
+        <div class="price-card reveal d1">
+          <div class="price-name">Sofa Cleaning</div>
+          <div class="price-amount"><sup>from AED </sup>149</div>
+          <p class="price-desc">2-seater: 149 · 3-seater: 189 · L-shape: 249</p>
+          <div class="price-sep"></div>
+          <div class="price-feats">
+            <div class="pf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg>Deep extraction cleaning</div>
+            <div class="pf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg>Stain treatment included</div>
+            <div class="pf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg>All fabric types</div>
+          </div>
+          <a href="https://wa.me/971545874342?text=I'd like sofa cleaning please." target="_blank" class="btn btn-outline" style="width:100%;justify-content:center">Book Sofa Clean</a>
+        </div>
+        <div class="price-card featured reveal d2">
+          <div class="feat-badge">Popular</div>
+          <div class="price-name">Carpet & Rug Cleaning</div>
+          <div class="price-amount"><sup>AED </sup>4<span>/sqft</span></div>
+          <p class="price-desc">Hot water extraction for all carpet and rug types.</p>
+          <div class="price-sep"></div>
+          <div class="price-feats">
+            <div class="pf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg>Hot water extraction</div>
+            <div class="pf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg>Stain & odour removal</div>
+            <div class="pf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg>Quick dry treatment</div>
+          </div>
+          <a href="https://wa.me/971545874342?text=I'd like carpet cleaning please." target="_blank" class="btn btn-primary" style="width:100%;justify-content:center">Book Carpet Clean</a>
+        </div>
+        <div class="price-card reveal d3">
+          <div class="price-name">Mattress & Appliances</div>
+          <div class="price-amount"><sup>from AED </sup>99</div>
+          <p class="price-desc">Single: 99 · Double: 149 · Oven: 120 · Fridge: 80</p>
+          <div class="price-sep"></div>
+          <div class="price-feats">
+            <div class="pf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg>UV & allergen treatment</div>
+            <div class="pf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg>Oven deep clean</div>
+            <div class="pf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg>Fridge deep clean</div>
+          </div>
+          <a href="https://wa.me/971545874342?text=I'd like mattress or appliance cleaning please." target="_blank" class="btn btn-outline" style="width:100%;justify-content:center">Book Now</a>
+        </div>
+      </div>
+    </div>
+    <p style="text-align:center;margin-top:28px;font-size:.9rem;color:var(--text3)">All prices include supplies. <a href="pricing.html" style="color:var(--green);text-decoration:none;font-weight:700" data-en="See full pricing →" data-ar="عرض كامل الأسعار →">See full pricing →</a></p>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section bg2" id="gallery">
+  <div class="container">
+    <div class="sec-head">
+      <div class="tag reveal"><span class="dot"></span><span data-en="Our Work" data-ar="أعمالنا">Our Work</span></div>
+      <h2 class="reveal" data-en="Real Cleans, Real Results" data-ar="تنظيف حقيقي، نتائج حقيقية">Real Cleans, Real Results</h2>
+    </div>
+    <div class="gal-grid">
+      <div class="gal-item reveal"><img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=900&q=85&fit=crop" alt="Professional cleaning"/></div>
+      <div class="gal-item reveal d1"><img src="https://images.unsplash.com/photo-1556909172-54557c7e4fb7?w=600&q=80&fit=crop" alt="Kitchen deep clean"/></div>
+      <div class="gal-item reveal d2"><img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=600&q=80&fit=crop" alt="Bathroom clean"/></div>
+      <div class="gal-item reveal d3"><img src="https://images.unsplash.com/photo-1563453392212-326f5e854473?w=600&q=80&fit=crop" alt="Sofa cleaning"/></div>
+      <div class="gal-item reveal d1"><img src="https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?w=900&q=80&fit=crop" alt="Clean home"/></div>
+      <div class="gal-item reveal d2"><img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=600&q=80&fit=crop" alt="Office cleaning"/></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band">
+  <div class="container">
+    <div class="cta-inner">
+      <div class="tag reveal" style="margin:0 auto 20px"><span class="dot"></span><span data-en="Get Started Today" data-ar="ابدأ اليوم">Get Started Today</span></div>
+      <h2 class="reveal" data-en="Ready for a Spotless Space?" data-ar="هل أنت مستعد لمساحة نظيفة؟">Ready for a Spotless Space?</h2>
+      <p class="reveal d2" data-en="WhatsApp us now and we'll reply within minutes. Same-day bookings available across Dubai." data-ar="راسلنا على واتساب الآن وسنرد في غضون دقائق. الحجوزات في نفس اليوم متاحة في جميع أنحاء دبي.">WhatsApp us now and we'll reply within minutes. Same-day bookings available across Dubai.</p>
+      <div class="cta-btns reveal d2">
+        <a href="https://wa.me/971545874342?text=Hello%2C%20I'd%20like%20to%20book%20a%20cleaning%20service%20with%20Safa%20Cleaning." target="_blank" rel="noopener" class="btn btn-wa">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.528 5.85L.072 23.927a.5.5 0 00.602.6l6.064-1.449A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+          <span data-en="Book via WhatsApp" data-ar="احجز عبر واتساب">Book via WhatsApp</span>
+        </a>
+        <a href="contact.html" class="btn btn-ghost" data-en="Contact Us" data-ar="اتصل بنا">Contact Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <div class="footer-logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+          <div class="footer-logo-text">Safa Cleaning<small>DUBAI · دبي</small></div>
+        </div>
+        <p>Professional cleaning for homes, offices and furniture across Dubai. Vetted staff, eco-friendly products, 100% satisfaction guaranteed. تنظيف احترافي في دبي.</p>
+        <div class="fsocials">
+          <a href="https://wa.me/971545874342" target="_blank" rel="noopener" class="fsoc" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.528 5.85L.072 23.927a.5.5 0 00.602.6l6.064-1.449A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg></a>
+          <a href="#" class="fsoc" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="17" height="17"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="mailto:Safacleaning@gmail.com" class="fsoc" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="17" height="17"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Services / الخدمات</h5>
+        <a href="services.html#residential">House Cleaning / تنظيف المنازل</a>
+        <a href="services.html#residential">Deep Cleaning / التنظيف العميق</a>
+        <a href="services.html#commercial">Commercial / التجاري</a>
+        <a href="services.html#furniture">Sofa & Rugs / الأرائك والسجاد</a>
+        <a href="services.html#furniture">Mattress / المراتب</a>
+      </div>
+      <div class="footer-col">
+        <h5>Pages / الصفحات</h5>
+        <a href="index.html">Home / الرئيسية</a>
+        <a href="services.html">Services / الخدمات</a>
+        <a href="pricing.html">Pricing / الأسعار</a>
+        <a href="contact.html">Contact / اتصل بنا</a>
+      </div>
+      <div class="footer-col">
+        <h5>Contact / التواصل</h5>
+        <a href="tel:+971545874342">+971 54 587 4342</a>
+        <a href="mailto:Safacleaning@gmail.com">Safacleaning@gmail.com</a>
+        <a href="https://wa.me/971545874342" target="_blank" rel="noopener">WhatsApp Us / واتساب</a>
+        <a href="#">Dubai, UAE · دبي، الإمارات</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Safa Cleaning Services. All rights reserved. Dubai, UAE.</p>
+      <div style="display:flex;gap:16px"><a href="#">Privacy</a><a href="#">Terms</a></div>
+    </div>
+  </div>
+</footer>
+
+<!-- WA FLOAT -->
+<div class="wa-float">
+  <a class="wa-float-btn" href="https://wa.me/971545874342?text=Hello%2C%20I'd%20like%20to%20book%20a%20cleaning%20service." target="_blank" rel="noopener" aria-label="Book via WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.528 5.85L.072 23.927a.5.5 0 00.602.6l6.064-1.449A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+  </a>
+  <div class="wa-float-label">Book via WhatsApp</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
