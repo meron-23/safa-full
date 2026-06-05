@@ -12,13 +12,14 @@
 </head>
 <body>
 <!-- NAV -->
-<nav class="nav" id="nav">
+<nav class="nav nav-light" id="nav">
   <div class="nav-inner">
     <a href="index.html" class="nav-logo">
-      <div class="nav-logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+      <div class="nav-logo-mark"><img src="Al safa logo.svg" alt="AI Safa Logo"/></div>
       <div class="nav-logo-text">Safa Cleaning<small>DUBAI</small></div>
     </a>
     <div class="nav-links">
+      <a href="index.html" class="active" data-en="Home" data-ar="الرئيسية">Home</a>
       <a href="services.html" data-en="Services" data-ar="الخدمات">Services</a>
       <a href="pricing.html" data-en="Pricing" data-ar="الأسعار">Pricing</a>
       <a href="contact.html" data-en="Contact" data-ar="اتصل بنا">Contact</a>
@@ -29,7 +30,7 @@
         <button class="lang-btn" onclick="setLang('ar')">AR</button>
       </div>
       <a href="https://wa.me/971545874342?text=Hello%2C%20I'd%20like%20to%20book%20a%20cleaning%20service." target="_blank" rel="noopener" class="nav-cta">
-        <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.528 5.85L.072 23.927a.5.5 0 00.602.6l6.064-1.449A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+        <img src="ic_baseline-whatsapp.svg" alt="WhatsApp" class="whatsapp-icon"/>
         <span data-en="Book Now" data-ar="احجز الآن">Book Now</span>
       </a>
       <button class="ham" onclick="toggleMob()"><span></span><span></span><span></span></button>
@@ -43,19 +44,22 @@
   <div class="mob-div"></div>
   <a href="tel:+971545874342">📞 +971 54 587 4342</a>
   <a href="mailto:Safacleaning@gmail.com">✉️ Safacleaning@gmail.com</a>
-  <a href="https://wa.me/971545874342" target="_blank" class="btn btn-wa" style="margin-top:8px;width:100%;justify-content:center">Book via WhatsApp</a>
+  <a href="https://wa.me/971545874342" target="_blank" class="btn btn-wa" style="margin-top:8px;width:100%;justify-content:center">
+    <img src="ic_baseline-whatsapp.svg" alt="WhatsApp" class="whatsapp-icon"/>
+    <span>Book via WhatsApp</span>
+  </a>
 </div>
 
 <!-- HERO -->
 <section class="hero">
-  <div class="hero-bg"><img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=1600&q=90&fit=crop&crop=center" alt="Professional cleaning Dubai"/></div>
-  <div class="container hero-content">
-    <div class="hero-eyebrow"><span class="dot"></span><span data-en="Dubai's Premium Cleaning Service" data-ar="خدمة التنظيف المتميزة في دبي">Dubai's Premium Cleaning Service</span></div>
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-eyebrow"><span class="dot"></span><span data-en="Dubai's Premium Cleaning Service" data-ar="خدمة التنظيف المتميزة في دبي">Dubai's Premium Cleaning Service</span></div>
     <h1 class="hero-h1" data-en="A Cleaner Home.<br/><span class='grad-text'>A Better Life.</span>" data-ar="منزل أنظف.<br/><span class='grad-text'>حياة أفضل.</span>">A Cleaner Home.<br/><span class="grad-text">A Better Life.</span></h1>
     <p class="hero-sub" data-en="Professional cleaning for Dubai homes, offices and furniture. Vetted staff, eco-friendly products, and a 100% satisfaction guarantee — every time." data-ar="تنظيف احترافي للمنازل والمكاتب والأثاث في دبي. موظفون موثوقون، منتجات صديقة للبيئة، وضمان الرضا 100%.">Professional cleaning for Dubai homes, offices and furniture. Vetted staff, eco-friendly products, and a 100% satisfaction guarantee — every time.</p>
     <div class="hero-btns">
       <a href="https://wa.me/971545874342?text=Hello%2C%20I'd%20like%20to%20book%20a%20cleaning%20service." target="_blank" rel="noopener" class="btn btn-wa">
-        <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.528 5.85L.072 23.927a.5.5 0 00.602.6l6.064-1.449A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+        <img src="ic_baseline-whatsapp.svg" alt="WhatsApp" class="whatsapp-icon"/>
         <span data-en="Book via WhatsApp" data-ar="احجز عبر واتساب">Book via WhatsApp</span>
       </a>
       <a href="pricing.html" class="btn btn-ghost" data-en="View Pricing" data-ar="عرض الأسعار">View Pricing</a>
@@ -73,6 +77,10 @@
       <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="13" height="13"><path d="M12 22V8"/><path d="M5 12H2a10 10 0 0020 0h-3"/></svg><span data-en="Eco Products" data-ar="منتجات بيئية">Eco Products</span></div>
       <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="13" height="13"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><span data-en="Same-day Available" data-ar="متاح في نفس اليوم">Same-day Available</span></div>
     </div>
+  </div>
+  <div class="hero-image">
+    <img src="hero-image.svg" alt="AI Safa Hero Image"/>
+  </div>
   </div>
 </section>
 
@@ -101,7 +109,7 @@
     <div class="process-grid">
       <div class="proc-step reveal d1">
         <div class="proc-num">01</div>
-        <div class="proc-icon"><svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.528 5.85L.072 23.927a.5.5 0 00.602.6l6.064-1.449A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg></div>
+        <div class="proc-icon"><img src="ic_baseline-whatsapp.svg" alt="WhatsApp" class="whatsapp-icon"/></div>
         <div class="proc-title" data-en="WhatsApp Us" data-ar="راسلنا على واتساب">WhatsApp Us</div>
         <div class="proc-text" data-en="Send your location, property type and preferred date. We reply within minutes." data-ar="أرسل موقعك ونوع العقار والتاريخ المفضل. نرد في غضون دقائق.">Send your location, property type and preferred date. We reply within minutes.</div>
       </div>
@@ -416,7 +424,7 @@
       <p class="reveal d2" data-en="WhatsApp us now and we'll reply within minutes. Same-day bookings available across Dubai." data-ar="راسلنا على واتساب الآن وسنرد في غضون دقائق. الحجوزات في نفس اليوم متاحة في جميع أنحاء دبي.">WhatsApp us now and we'll reply within minutes. Same-day bookings available across Dubai.</p>
       <div class="cta-btns reveal d2">
         <a href="https://wa.me/971545874342?text=Hello%2C%20I'd%20like%20to%20book%20a%20cleaning%20service%20with%20Safa%20Cleaning." target="_blank" rel="noopener" class="btn btn-wa">
-          <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.528 5.85L.072 23.927a.5.5 0 00.602.6l6.064-1.449A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+          <img src="ic_baseline-whatsapp.svg" alt="WhatsApp" class="whatsapp-icon"/>
           <span data-en="Book via WhatsApp" data-ar="احجز عبر واتساب">Book via WhatsApp</span>
         </a>
         <a href="contact.html" class="btn btn-ghost" data-en="Contact Us" data-ar="اتصل بنا">Contact Us</a>
@@ -431,12 +439,12 @@
     <div class="footer-grid">
       <div>
         <div class="footer-logo">
-          <div class="footer-logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+          <div class="footer-logo-mark"><img src="Al safa logo.svg" alt="AI Safa Logo"/></div>
           <div class="footer-logo-text">Safa Cleaning<small>DUBAI · دبي</small></div>
         </div>
         <p>Professional cleaning for homes, offices and furniture across Dubai. Vetted staff, eco-friendly products, 100% satisfaction guaranteed. تنظيف احترافي في دبي.</p>
         <div class="fsocials">
-          <a href="https://wa.me/971545874342" target="_blank" rel="noopener" class="fsoc" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.528 5.85L.072 23.927a.5.5 0 00.602.6l6.064-1.449A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg></a>
+          <a href="https://wa.me/971545874342" target="_blank" rel="noopener" class="fsoc" aria-label="WhatsApp"><img src="ic_baseline-whatsapp.svg" alt="WhatsApp" class="whatsapp-icon"/></a>
           <a href="#" class="fsoc" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="17" height="17"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
           <a href="mailto:Safacleaning@gmail.com" class="fsoc" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="17" height="17"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
         </div>
@@ -474,7 +482,7 @@
 <!-- WA FLOAT -->
 <div class="wa-float">
   <a class="wa-float-btn" href="https://wa.me/971545874342?text=Hello%2C%20I'd%20like%20to%20book%20a%20cleaning%20service." target="_blank" rel="noopener" aria-label="Book via WhatsApp">
-    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.528 5.85L.072 23.927a.5.5 0 00.602.6l6.064-1.449A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+    <img src="ic_baseline-whatsapp.svg" alt="WhatsApp" class="whatsapp-icon"/>
   </a>
   <div class="wa-float-label">Book via WhatsApp</div>
 </div>
